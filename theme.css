@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Seychelles Dusk 3.1.1 — Obsidian theme
+   Seychelles Dusk 3.1.2 — Obsidian theme
    The pink sand of Anse Source d'Argent at dusk.
 
    The window is the photograph: dusk cloud along the top, dry sand to read
@@ -576,6 +576,16 @@ kbd,
   color: var(--ad-ink);
 }
 
+/* Group names in Canvas: Obsidian guesses the text colour wrong. */
+.canvas-node-group:not(.mod-canvas-color-custom) {
+  --text-on-accent-inverted: var(--text-on-accent);
+}
+
+.theme-dark .canvas-node-group.mod-canvas-color-custom {
+  --text-on-accent: var(--ad-ink);
+  --text-on-accent-inverted: var(--ad-page);
+}
+
 /* 4. File explorer: every top folder takes one colour of the scene.
    A folder and what it holds make one card: the name on a wash, the contents
    on the veil of the same hue. The colour follows the folder's name and never
@@ -645,21 +655,21 @@ kbd,
 
 .nav-folder-title:not([data-path*="/"]),
 .nav-folder-title:not([data-path*="/"]) + .nav-folder-children {
-  --ad-is-1: max(0%, 100% - 100% * max(var(--ad-i) - 1, 1 - var(--ad-i)));
-  --ad-is-2: max(0%, 100% - 100% * max(var(--ad-i) - 2, 2 - var(--ad-i)));
-  --ad-is-3: max(0%, 100% - 100% * max(var(--ad-i) - 3, 3 - var(--ad-i)));
-  --ad-is-4: max(0%, 100% - 100% * max(var(--ad-i) - 4, 4 - var(--ad-i)));
-  --ad-is-5: max(0%, 100% - 100% * max(var(--ad-i) - 5, 5 - var(--ad-i)));
-  --ad-is-6: max(0%, 100% - 100% * max(var(--ad-i) - 6, 6 - var(--ad-i)));
-  --ad-is-7: max(0%, 100% - 100% * max(var(--ad-i) - 7, 7 - var(--ad-i)));
-  --ad-is-8: max(0%, 100% - 100% * max(var(--ad-i) - 8, 8 - var(--ad-i)));
-  --ad-is-9: max(0%, 100% - 100% * max(var(--ad-i) - 9, 9 - var(--ad-i)));
-  --ad-f: color-mix(in oklab, var(--ad-rock) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud) var(--ad-is-8), color-mix(in oklab, var(--ad-palm) var(--ad-is-7), color-mix(in oklab, var(--ad-sky) var(--ad-is-6), color-mix(in oklab, var(--ad-glow) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk) var(--ad-is-3), color-mix(in oklab, var(--ad-sun) var(--ad-is-2), color-mix(in oklab, var(--ad-sea) var(--ad-is-1), var(--ad-sand))))))))));
-  --ad-f-ink: color-mix(in oklab, var(--ad-rock-ink) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud-ink) var(--ad-is-8), color-mix(in oklab, var(--ad-palm-ink) var(--ad-is-7), color-mix(in oklab, var(--ad-sky-ink) var(--ad-is-6), color-mix(in oklab, var(--ad-glow-ink) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle-ink) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk-ink) var(--ad-is-3), color-mix(in oklab, var(--ad-sun-ink) var(--ad-is-2), color-mix(in oklab, var(--ad-sea-ink) var(--ad-is-1), var(--ad-sand-ink))))))))));
-  --ad-f-wash: color-mix(in oklab, var(--ad-rock-wash) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud-wash) var(--ad-is-8), color-mix(in oklab, var(--ad-palm-wash) var(--ad-is-7), color-mix(in oklab, var(--ad-sky-wash) var(--ad-is-6), color-mix(in oklab, var(--ad-glow-wash) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle-wash) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk-wash) var(--ad-is-3), color-mix(in oklab, var(--ad-sun-wash) var(--ad-is-2), color-mix(in oklab, var(--ad-sea-wash) var(--ad-is-1), var(--ad-sand-wash))))))))));
-  --ad-f-veil: color-mix(in oklab, var(--ad-rock-veil) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud-veil) var(--ad-is-8), color-mix(in oklab, var(--ad-palm-veil) var(--ad-is-7), color-mix(in oklab, var(--ad-sky-veil) var(--ad-is-6), color-mix(in oklab, var(--ad-glow-veil) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle-veil) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk-veil) var(--ad-is-3), color-mix(in oklab, var(--ad-sun-veil) var(--ad-is-2), color-mix(in oklab, var(--ad-sea-veil) var(--ad-is-1), var(--ad-sand-veil))))))))));
-  --ad-f-lit: color-mix(in oklab, var(--ad-rock-lit) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud-lit) var(--ad-is-8), color-mix(in oklab, var(--ad-palm-lit) var(--ad-is-7), color-mix(in oklab, var(--ad-sky-lit) var(--ad-is-6), color-mix(in oklab, var(--ad-glow-lit) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle-lit) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk-lit) var(--ad-is-3), color-mix(in oklab, var(--ad-sun-lit) var(--ad-is-2), color-mix(in oklab, var(--ad-sea-lit) var(--ad-is-1), var(--ad-sand-lit))))))))));
-  --ad-f-lit-ink: color-mix(in oklab, var(--ad-rock-lit-ink) var(--ad-is-9), color-mix(in oklab, var(--ad-cloud-lit-ink) var(--ad-is-8), color-mix(in oklab, var(--ad-palm-lit-ink) var(--ad-is-7), color-mix(in oklab, var(--ad-sky-lit-ink) var(--ad-is-6), color-mix(in oklab, var(--ad-glow-lit-ink) var(--ad-is-5), color-mix(in oklab, var(--ad-jungle-lit-ink) var(--ad-is-4), color-mix(in oklab, var(--ad-dusk-lit-ink) var(--ad-is-3), color-mix(in oklab, var(--ad-sun-lit-ink) var(--ad-is-2), color-mix(in oklab, var(--ad-sea-lit-ink) var(--ad-is-1), var(--ad-sand-lit-ink))))))))));
+  --ad-1: max(0%, 100% - 100% * max(var(--ad-i) - 1, 1 - var(--ad-i)));
+  --ad-2: max(0%, 100% - 100% * max(var(--ad-i) - 2, 2 - var(--ad-i)));
+  --ad-3: max(0%, 100% - 100% * max(var(--ad-i) - 3, 3 - var(--ad-i)));
+  --ad-4: max(0%, 100% - 100% * max(var(--ad-i) - 4, 4 - var(--ad-i)));
+  --ad-5: max(0%, 100% - 100% * max(var(--ad-i) - 5, 5 - var(--ad-i)));
+  --ad-6: max(0%, 100% - 100% * max(var(--ad-i) - 6, 6 - var(--ad-i)));
+  --ad-7: max(0%, 100% - 100% * max(var(--ad-i) - 7, 7 - var(--ad-i)));
+  --ad-8: max(0%, 100% - 100% * max(var(--ad-i) - 8, 8 - var(--ad-i)));
+  --ad-9: max(0%, 100% - 100% * max(var(--ad-i) - 9, 9 - var(--ad-i)));
+  --ad-f: color-mix(in oklab, var(--ad-rock) var(--ad-9), color-mix(in oklab, var(--ad-cloud) var(--ad-8), color-mix(in oklab, var(--ad-palm) var(--ad-7), color-mix(in oklab, var(--ad-sky) var(--ad-6), color-mix(in oklab, var(--ad-glow) var(--ad-5), color-mix(in oklab, var(--ad-jungle) var(--ad-4), color-mix(in oklab, var(--ad-dusk) var(--ad-3), color-mix(in oklab, var(--ad-sun) var(--ad-2), color-mix(in oklab, var(--ad-sea) var(--ad-1), var(--ad-sand))))))))));
+  --ad-f-ink: color-mix(in oklab, var(--ad-rock-ink) var(--ad-9), color-mix(in oklab, var(--ad-cloud-ink) var(--ad-8), color-mix(in oklab, var(--ad-palm-ink) var(--ad-7), color-mix(in oklab, var(--ad-sky-ink) var(--ad-6), color-mix(in oklab, var(--ad-glow-ink) var(--ad-5), color-mix(in oklab, var(--ad-jungle-ink) var(--ad-4), color-mix(in oklab, var(--ad-dusk-ink) var(--ad-3), color-mix(in oklab, var(--ad-sun-ink) var(--ad-2), color-mix(in oklab, var(--ad-sea-ink) var(--ad-1), var(--ad-sand-ink))))))))));
+  --ad-f-wash: color-mix(in oklab, var(--ad-rock-wash) var(--ad-9), color-mix(in oklab, var(--ad-cloud-wash) var(--ad-8), color-mix(in oklab, var(--ad-palm-wash) var(--ad-7), color-mix(in oklab, var(--ad-sky-wash) var(--ad-6), color-mix(in oklab, var(--ad-glow-wash) var(--ad-5), color-mix(in oklab, var(--ad-jungle-wash) var(--ad-4), color-mix(in oklab, var(--ad-dusk-wash) var(--ad-3), color-mix(in oklab, var(--ad-sun-wash) var(--ad-2), color-mix(in oklab, var(--ad-sea-wash) var(--ad-1), var(--ad-sand-wash))))))))));
+  --ad-f-veil: color-mix(in oklab, var(--ad-rock-veil) var(--ad-9), color-mix(in oklab, var(--ad-cloud-veil) var(--ad-8), color-mix(in oklab, var(--ad-palm-veil) var(--ad-7), color-mix(in oklab, var(--ad-sky-veil) var(--ad-6), color-mix(in oklab, var(--ad-glow-veil) var(--ad-5), color-mix(in oklab, var(--ad-jungle-veil) var(--ad-4), color-mix(in oklab, var(--ad-dusk-veil) var(--ad-3), color-mix(in oklab, var(--ad-sun-veil) var(--ad-2), color-mix(in oklab, var(--ad-sea-veil) var(--ad-1), var(--ad-sand-veil))))))))));
+  --ad-f-lit: color-mix(in oklab, var(--ad-rock-lit) var(--ad-9), color-mix(in oklab, var(--ad-cloud-lit) var(--ad-8), color-mix(in oklab, var(--ad-palm-lit) var(--ad-7), color-mix(in oklab, var(--ad-sky-lit) var(--ad-6), color-mix(in oklab, var(--ad-glow-lit) var(--ad-5), color-mix(in oklab, var(--ad-jungle-lit) var(--ad-4), color-mix(in oklab, var(--ad-dusk-lit) var(--ad-3), color-mix(in oklab, var(--ad-sun-lit) var(--ad-2), color-mix(in oklab, var(--ad-sea-lit) var(--ad-1), var(--ad-sand-lit))))))))));
+  --ad-f-lit-ink: color-mix(in oklab, var(--ad-rock-lit-ink) var(--ad-9), color-mix(in oklab, var(--ad-cloud-lit-ink) var(--ad-8), color-mix(in oklab, var(--ad-palm-lit-ink) var(--ad-7), color-mix(in oklab, var(--ad-sky-lit-ink) var(--ad-6), color-mix(in oklab, var(--ad-glow-lit-ink) var(--ad-5), color-mix(in oklab, var(--ad-jungle-lit-ink) var(--ad-4), color-mix(in oklab, var(--ad-dusk-lit-ink) var(--ad-3), color-mix(in oklab, var(--ad-sun-lit-ink) var(--ad-2), color-mix(in oklab, var(--ad-sea-lit-ink) var(--ad-1), var(--ad-sand-lit-ink))))))))));
 }
 
 /* A small gap makes the folders a row of pebbles, not one striped slab. */
