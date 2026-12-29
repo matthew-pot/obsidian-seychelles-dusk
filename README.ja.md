@@ -4,7 +4,7 @@
 
 夕暮れのセイシェル、ピンクの砂浜の色でつくった [Obsidian](https://obsidian.md) テーマです。ライトとダークの両方があります。
 
-![Seychelles Dusk のライトモード：ピンクの砂の面、色分けされたフォルダ、大きさごとに色が違う H1〜H6 の見出し](images/light.png)
+![Seychelles Dusk のライトモード：ピンクの砂の面、色分けされたフォルダ、大きさごとに色が違う H1〜H6 の見出し](screenshot.png)
 
 ![Seychelles Dusk のダークモード：日が沈んだあとの同じ浜辺](images/dark.png)
 

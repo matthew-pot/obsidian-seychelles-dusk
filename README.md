@@ -4,7 +4,7 @@ English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
 An [Obsidian](https://obsidian.md) theme in the colours of a pink beach in the Seychelles at dusk, with a light and a dark mode.
 
-![Seychelles Dusk, light mode: pink sand surfaces, coloured folders, six heading sizes from H1 to H6, each in its own colour](images/light.png)
+![Seychelles Dusk, light mode: pink sand surfaces, coloured folders, six heading sizes from H1 to H6, each in its own colour](screenshot.png)
 
 ![Seychelles Dusk, dark mode: the same beach after sunset](images/dark.png)
 

@@ -4,7 +4,7 @@
 
 一款 [Obsidian](https://obsidian.md) 主题，配色取自黄昏时分塞舌尔的粉色沙滩，提供浅色和深色两种模式。
 
-![Seychelles Dusk 浅色模式：粉色沙滩般的界面、彩色文件夹和从 H1 到 H6 大小与颜色各不相同的标题](images/light.png)
+![Seychelles Dusk 浅色模式：粉色沙滩般的界面、彩色文件夹和从 H1 到 H6 大小与颜色各不相同的标题](screenshot.png)
 
 ![Seychelles Dusk 深色模式：日落之后的同一片海滩](images/dark.png)
 
