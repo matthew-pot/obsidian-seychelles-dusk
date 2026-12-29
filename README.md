@@ -103,7 +103,8 @@ Folder names that start with a Latin letter, a digit, Japanese kana, or a common
 Add a CSS snippet with the folder's name and a number:
 
 ```css
-.nav-folder:has(> .nav-folder-title[data-path="Projects"]) { --ad-i: 1; }
+.nav-folder-title[data-path="Projects"],
+.nav-folder-title[data-path="Projects"] + .nav-folder-children { --ad-i: 1; }
 ```
 
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |

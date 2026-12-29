@@ -103,7 +103,8 @@ CSS スニペットではなく、テーマとして入れてください。プ�
 フォルダの名前と色の番号を書いた CSS スニペットを追加します。
 
 ```css
-.nav-folder:has(> .nav-folder-title[data-path="Projects"]) { --ad-i: 1; }
+.nav-folder-title[data-path="Projects"],
+.nav-folder-title[data-path="Projects"] + .nav-folder-children { --ad-i: 1; }
 ```
 
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |

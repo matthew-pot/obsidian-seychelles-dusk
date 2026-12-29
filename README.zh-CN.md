@@ -103,7 +103,8 @@
 添加一段 CSS 代码片段，写上文件夹名称和颜色编号：
 
 ```css
-.nav-folder:has(> .nav-folder-title[data-path="Projects"]) { --ad-i: 1; }
+.nav-folder-title[data-path="Projects"],
+.nav-folder-title[data-path="Projects"] + .nav-folder-children { --ad-i: 1; }
 ```
 
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
