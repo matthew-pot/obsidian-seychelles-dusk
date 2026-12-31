@@ -123,4 +123,6 @@ Obsidian 1.15.0 and 1.16.2 on macOS. The mobile layout was checked only with the
 
 Made by [Matthew (matthew-pot)](https://github.com/matthew-pot).
 
+Photo in `screenshot.png`: "[Seychelles sunset over beach](https://www.flickr.com/photos/46917231@N05/52312571649/)" by Ben & Gab, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped. The photo is not covered by the MIT license.
+
 The reference photographs are not included. This is an independent work, not affiliated with or endorsed by Masayoshi Takanaka or the rights holders of his music.

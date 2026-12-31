@@ -123,4 +123,6 @@ macOS の Obsidian 1.15.0 と 1.16.2 で確認しています。モバイル表�
 
 制作：[Matthew (matthew-pot)](https://github.com/matthew-pot)
 
+`screenshot.png`の中の写真：Ben & Gab「[Seychelles sunset over beach](https://www.flickr.com/photos/46917231@N05/52312571649/)」、[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)、切り抜いて使用。この写真はMITライセンスの対象外です。
+
 参照した写真は同梱していません。このテーマは個人の制作物で、高中正義氏および楽曲の権利者とは関係がなく、承認を受けたものでもありません。

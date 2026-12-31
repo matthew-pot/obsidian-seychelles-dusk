@@ -123,4 +123,6 @@
 
 制作：[Matthew (matthew-pot)](https://github.com/matthew-pot)
 
+`screenshot.png` 中的照片：Ben & Gab，“[Seychelles sunset over beach](https://www.flickr.com/photos/46917231@N05/52312571649/)”，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)，经裁剪。该照片不适用 MIT 许可证。
+
 参考照片未包含在内。本主题是独立作品，与高中正义先生及其音乐的版权方没有关联，也未获得其认可。
